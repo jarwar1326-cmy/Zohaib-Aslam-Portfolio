@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#g1)"/>
+  <rect x="44" y="38" width="552" height="324" rx="18" fill="#0B1120" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="72" cy="64" r="5" fill="#F43F5E"/>
+  <circle cx="90" cy="64" r="5" fill="#F59E0B"/>
+  <circle cx="108" cy="64" r="5" fill="#10B981"/>
+  <rect x="148" y="56" width="180" height="16" rx="8" fill="#1E293B"/>
+  <!-- Telemetry Chart -->
+  <rect x="72" y="96" width="320" height="150" rx="12" fill="#111827" stroke="#1E293B"/>
+  <path d="M92 214 L138 184 L184 196 L232 142 L280 158 L328 118 L372 130" stroke="#6366F1" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M92 214 L138 184 L184 196 L232 142 L280 158 L328 118 L372 130 L372 228 L92 228 Z" fill="#6366F1" fill-opacity="0.18"/>
+  <circle cx="328" cy="118" r="6" fill="#22D3EE"/>
+  <!-- Side Metrics -->
+  <rect x="412" y="96" width="156" height="68" rx="12" fill="#111827" stroke="#1E293B"/>
+  <rect x="430" y="114" width="60" height="10" rx="5" fill="#475569"/>
+  <rect x="430" y="134" width="94" height="14" rx="5" fill="#34D399" fill-opacity="0.8"/>
+  <rect x="412" y="178" width="156" height="68" rx="12" fill="#111827" stroke="#1E293B"/>
+  <rect x="430" y="196" width="76" height="10" rx="5" fill="#475569"/>
+  <rect x="430" y="216" width="108" height="14" rx="5" fill="#818CF8" fill-opacity="0.8"/>
+  <!-- Bottom bars -->
+  <rect x="72" y="264" width="496" height="72" rx="12" fill="#111827" stroke="#1E293B"/>
+  <rect x="96" y="286" width="90" height="28" rx="8" fill="#6366F1" fill-opacity="0.25"/>
+  <rect x="204" y="286" width="110" height="28" rx="8" fill="#10B981" fill-opacity="0.2"/>
+  <rect x="332" y="286" width="100" height="28" rx="8" fill="#22D3EE" fill-opacity="0.2"/>
+  <rect x="450" y="286" width="94" height="28" rx="8" fill="#1E293B"/>
+</svg>

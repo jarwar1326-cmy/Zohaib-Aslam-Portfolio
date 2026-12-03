@@ -1,0 +1,69 @@
+{
+  "name": "Zohaib Aslam",
+  "role": "Creative Full-Stack Developer & UI Engineer",
+  "tagline": "Crafting fast, expressive web interfaces and resilient digital products.",
+  "location": "San Francisco, CA (Remote Worldwide)",
+  "availability": "Available for Q1/Q2 select projects",
+  "email": "hello@alexvance.dev",
+  "socials": {
+    "github": "https://github.com",
+    "linkedin": "https://linkedin.com",
+    "x": "https://x.com",
+    "dribbble": "https://dribbble.com"
+  },
+  "stats": [
+    { "label": "Years Experience", "value": "6+" },
+    { "label": "Shipped Products", "value": "34" },
+    { "label": "Open Source Stars", "value": "2.4k" },
+    { "label": "Avg. Lighthouse", "value": "99" }
+  ],
+  "skills": [
+    {
+      "category": "Frontend & UI",
+      "items": ["HTML5 / Semantic Web", "Tailwind CSS", "JavaScript (ES6+)", "TypeScript", "React & Next.js", "Motion & SVG"]
+    },
+    {
+      "category": "Backend & APIs",
+      "items": ["Node.js & Express", "REST & AJAX / Fetch", "GraphQL", "PostgreSQL", "Redis", "Serverless Edge"]
+    },
+    {
+      "category": "Design & Craft",
+      "items": ["Design Systems", "Figma Prototyping", "Web Accessibility (WCAG)", "Micro-interactions", "Performance Tuning"]
+    }
+  ],
+  "experience": [
+    {
+      "period": "2024 — Present",
+      "role": "Senior Frontend Engineer",
+      "company": "Northstar Labs",
+      "location": "San Francisco, CA",
+      "summary": "Leading architecture for an interactive analytics studio and multi-brand design system serving 120k+ monthly active teams.",
+      "highlights": [
+        "Cut initial bundle payload by 42% and improved Core Web Vitals across all core views.",
+        "Built zero-dependency reactive data tables and real-time AJAX collaboration widgets."
+      ]
+    },
+    {
+      "period": "2021 — 2024",
+      "role": "Product Engineer",
+      "company": "Kinetix Cloud",
+      "location": "Remote",
+      "summary": "Owned end-to-end UX engineering for developer dashboards, billing flows, and interactive API playgrounds.",
+      "highlights": [
+        "Designed and shipped a token-driven component library adopted by 6 product squads.",
+        "Increased onboarding completion by 28% through progressive disclosure and instant validation."
+      ]
+    },
+    {
+      "period": "2019 — 2021",
+      "role": "Web Developer & UI Designer",
+      "company": "Studio Meridian",
+      "location": "Seattle, WA",
+      "summary": "Partnered with early-stage founders to launch editorial marketing sites, interactive portfolios, and SaaS MVPs.",
+      "highlights": [
+        "Delivered 18 bespoke client launches with 98+ Lighthouse performance and accessibility scores.",
+        "Automated static asset pipelines and accessible form integrations."
+      ]
+    }
+  ]
+}

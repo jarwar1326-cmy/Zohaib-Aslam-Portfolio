@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#06201D"/>
+  <rect x="52" y="42" width="248" height="316" rx="18" fill="#0B2E29" stroke="#14B8A6" stroke-opacity="0.35"/>
+  <rect x="76" y="72" width="96" height="24" rx="12" fill="#10B981" fill-opacity="0.2" stroke="#34D399" stroke-opacity="0.5"/>
+  <rect x="76" y="114" width="200" height="18" rx="6" fill="#E2E8F0" fill-opacity="0.85"/>
+  <rect x="76" y="142" width="160" height="12" rx="6" fill="#94A3B8" fill-opacity="0.5"/>
+  <rect x="76" y="182" width="88" height="36" rx="10" fill="#10B981"/>
+  <rect x="176" y="182" width="96" height="36" rx="10" stroke="#34D399" stroke-opacity="0.5"/>
+  <rect x="76" y="244" width="196" height="86" rx="12" fill="#06201D" stroke="#134E4A"/>
+  <!-- Color tokens -->
+  <rect x="328" y="42" width="260" height="148" rx="18" fill="#0B2E29" stroke="#14B8A6" stroke-opacity="0.35"/>
+  <circle cx="378" cy="116" r="28" fill="#10B981"/>
+  <circle cx="430" cy="116" r="28" fill="#06B6D4"/>
+  <circle cx="482" cy="116" r="28" fill="#6366F1"/>
+  <circle cx="534" cy="116" r="28" fill="#F8FAFC"/>
+  <!-- Typography card -->
+  <rect x="328" y="210" width="260" height="148" rx="18" fill="#0B2E29" stroke="#14B8A6" stroke-opacity="0.35"/>
+  <text x="356" y="276" fill="#F8FAFC" font-family="Georgia, serif" font-size="44" font-style="italic">Aa Bb</text>
+  <rect x="356" y="302" width="188" height="10" rx="5" fill="#5EEAD4" fill-opacity="0.55"/>
+  <rect x="356" y="322" width="134" height="10" rx="5" fill="#94A3B8" fill-opacity="0.4"/>
+</svg>

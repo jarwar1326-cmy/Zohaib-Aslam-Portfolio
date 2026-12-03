@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="vbg" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1024"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#vbg)"/>
+  <rect x="48" y="44" width="544" height="312" rx="20" fill="#140D1C" stroke="#FB7185" stroke-opacity="0.3"/>
+  <!-- Waveform -->
+  <path d="M84 148 Q120 74 156 148 T228 148 T300 148 T372 148 T444 148 T516 148 T556 148" stroke="#FB7185" stroke-width="3.5" fill="none"/>
+  <path d="M84 148 Q120 205 156 148 T228 148 T300 148 T372 148 T444 148 T516 148 T556 148" stroke="#F59E0B" stroke-opacity="0.7" stroke-width="2.5" fill="none"/>
+  <!-- Synth Pads -->
+  <rect x="84" y="220" width="96" height="96" rx="14" fill="#FB7185" fill-opacity="0.22" stroke="#FB7185"/>
+  <rect x="196" y="220" width="96" height="96" rx="14" fill="#1E1B2E" stroke="#475569"/>
+  <rect x="308" y="220" width="96" height="96" rx="14" fill="#F59E0B" fill-opacity="0.22" stroke="#F59E0B"/>
+  <rect x="420" y="220" width="96" height="96" rx="14" fill="#1E1B2E" stroke="#475569"/>
+  <circle cx="546" cy="268" r="22" stroke="#FB7185" stroke-width="3"/>
+  <line x1="546" y1="268" x2="558" y2="254" stroke="#F8FAFC" stroke-width="3" stroke-linecap="round"/>
+</svg>
