@@ -1,68 +1,94 @@
 {
   "name": "Zohaib Aslam",
-  "role": "Creative Full-Stack Developer & UI Engineer",
-  "tagline": "Crafting fast, expressive web interfaces and resilient digital products.",
-  "location": "San Francisco, CA (Remote Worldwide)",
-  "availability": "Available for Q1/Q2 select projects",
-  "email": "hello@alexvance.dev",
+  "initials": "ZA",
+  "role": "Web Developer and App Developer",
+  "kicker": "Hi, I'm Zohaib Aslam — Web & App Developer",
+  "heroTitleLine1": "I Build Websites &",
+  "heroTitleHighlight": "Apps People Love.",
+  "tagline": "I design clean, modern websites and build fast Android apps that help businesses grow.",
+  "location": "Tando Allahyar, Sindh, Pakistan",
+  "timezone": "Asia/Karachi",
+  "timezoneLabel": "Pakistan Time (PKT)",
+  "availability": "Available for new projects",
+  "email": "zohaibaslam5379@gmail.com",
+  "whatsapp": "923103932884",
+  "photo": "assets/serious-young-man-hero.webp",
+  "focus": "Web & App Development",
+  "education": "",
+  "languages": "English, Urdu, Sindhi",
+  "aboutHeadline": "I turn ideas into simple, fast websites and mobile apps.",
+  "aboutBio1": "I work with startups, small businesses, and clients to build modern websites and Android apps that are easy to use and look great on every screen.",
+  "aboutBio2": "From simple business websites to custom software and graphic design, I focus on clean design, fast loading speed, and reliable code.",
+  "contactEndpoint": "",
   "socials": {
-    "github": "https://github.com",
-    "linkedin": "https://linkedin.com",
-    "x": "https://x.com",
-    "dribbble": "https://dribbble.com"
+    "github": "https://github.com/jarwar1326-cmy",
+    "linkedin": "https://www.linkedin.com",
+    "dribbble": "https://jarwar1326-cmy.github.io/Zohaib-Aslam-Portfolio/"
   },
   "stats": [
-    { "label": "Years Experience", "value": "6+" },
-    { "label": "Shipped Products", "value": "34" },
-    { "label": "Open Source Stars", "value": "2.4k" },
-    { "label": "Avg. Lighthouse", "value": "99" }
+    {
+      "label": "Years Experience",
+      "value": "4+"
+    },
+    {
+      "label": "Projects Done",
+      "value": "20+"
+    },
+    {
+      "label": "Happy Clients",
+      "value": "15+"
+    },
+    {
+      "label": "Speed Score",
+      "value": "99%"
+    }
   ],
   "skills": [
     {
-      "category": "Frontend & UI",
-      "items": ["HTML5 / Semantic Web", "Tailwind CSS", "JavaScript (ES6+)", "TypeScript", "React & Next.js", "Motion & SVG"]
+      "category": "Website Development",
+      "items": [
+        "HTML5",
+        "Tailwind CSS",
+        "JavaScript",
+        "AJAX & APIs",
+        "Mobile-Friendly Design"
+      ]
     },
     {
-      "category": "Backend & APIs",
-      "items": ["Node.js & Express", "REST & AJAX / Fetch", "GraphQL", "PostgreSQL", "Redis", "Serverless Edge"]
+      "category": "Android & Backend",
+      "items": [
+        "Android Apps",
+        "Kotlin & Java",
+        "Node.js",
+        "Firebase",
+        "REST APIs"
+      ]
     },
     {
-      "category": "Design & Craft",
-      "items": ["Design Systems", "Figma Prototyping", "Web Accessibility (WCAG)", "Micro-interactions", "Performance Tuning"]
+      "category": "Design & Creative",
+      "items": [
+        "UI / App Design",
+        "Figma",
+        "Fast Performance"
+      ]
+    },
+    {
+      "category": "Graph Designing",
+      "items": [
+        "I also do Graph Designing. This is my hobby"
+      ]
     }
   ],
   "experience": [
     {
-      "period": "2024 — Present",
-      "role": "Senior Frontend Engineer",
-      "company": "Northstar Labs",
-      "location": "San Francisco, CA",
-      "summary": "Leading architecture for an interactive analytics studio and multi-brand design system serving 120k+ monthly active teams.",
-      "highlights": [
-        "Cut initial bundle payload by 42% and improved Core Web Vitals across all core views.",
-        "Built zero-dependency reactive data tables and real-time AJAX collaboration widgets."
-      ]
-    },
-    {
-      "period": "2021 — 2024",
-      "role": "Product Engineer",
-      "company": "Kinetix Cloud",
+      "period": "4+ Years Experience",
+      "role": "Web & Android Developer",
+      "company": "Freelance Studio",
       "location": "Remote",
-      "summary": "Owned end-to-end UX engineering for developer dashboards, billing flows, and interactive API playgrounds.",
+      "summary": "Building clean websites, Android mobile apps, and graphic designs for clients and growing businesses.",
       "highlights": [
-        "Designed and shipped a token-driven component library adopted by 6 product squads.",
-        "Increased onboarding completion by 28% through progressive disclosure and instant validation."
-      ]
-    },
-    {
-      "period": "2019 — 2021",
-      "role": "Web Developer & UI Designer",
-      "company": "Studio Meridian",
-      "location": "Seattle, WA",
-      "summary": "Partnered with early-stage founders to launch editorial marketing sites, interactive portfolios, and SaaS MVPs.",
-      "highlights": [
-        "Delivered 18 bespoke client launches with 98+ Lighthouse performance and accessibility scores.",
-        "Automated static asset pipelines and accessible form integrations."
+        "Built fast, mobile-friendly websites with modern layouts and smooth animations.",
+        "Created reliable Android apps that are simple and enjoyable to use."
       ]
     }
   ]

@@ -2,11 +2,14 @@
 <html lang="en" class="dark">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zohaib Aslam | Portfolio</title>
-  <meta name="description" content="Portfolio of Zohaib Aslam, web and Android developer building fast, polished digital experiences." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#060913" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Zohaib Aslam — Portfolio</title>
+  <meta name="description" content="I design clean, modern websites and build fast Android apps that help businesses grow." />
+  <link rel="preload" as="image" href="assets/serious-young-man-hero.webp" type="image/webp" fetchpriority="high" />
 
-  <!-- Prevent theme flicker -->
   <script>
     (function () {
       const saved = localStorage.getItem('portfolio_theme');
@@ -19,61 +22,43 @@
     })();
   </script>
 
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            obsidian: '#0B0F17'
-          }
-        }
-      }
-    };
-  </script>
-
+  <link rel="stylesheet" href="css/tailwind.min.css" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
-<body id="top" class="hero-page min-h-screen bg-slate-50 text-slate-900 dark:bg-obsidian dark:text-slate-100 selection:bg-indigo-500/30">
-  <aside class="floating-socials" aria-label="Social links">
-    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M12 2.5a9.5 9.5 0 0 0-3 18.5c.48.09.66-.2.66-.45v-1.66c-2.69.58-3.26-1.14-3.26-1.14-.44-1.12-1.07-1.42-1.07-1.42-.88-.6.07-.59.07-.59.97.07 1.48 1 1.48 1 .86 1.48 2.26 1.05 2.81.8.09-.62.34-1.05.62-1.29-2.15-.25-4.41-1.08-4.41-4.78 0-1.05.38-1.92 1-2.59-.1-.25-.43-1.23.1-2.56 0 0 .82-.26 2.66 1a9.2 9.2 0 0 1 4.84 0c1.84-1.26 2.65-1 2.65-1 .53 1.33.2 2.31.1 2.56.62.67 1 1.54 1 2.59 0 3.71-2.27 4.53-4.43 4.77.35.3.66.89.66 1.8v2.66c0 .25.18.55.67.45A9.5 9.5 0 0 0 12 2.5Z"/>
-      </svg>
-    </a>
-    <a href="https://wa.me/923103932884" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" title="WhatsApp">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.56 0 .25 5.31.25 11.82c0 2.08.54 4.12 1.57 5.91L.14 24l6.43-1.69a11.82 11.82 0 0 0 5.48 1.39h.01c6.5 0 11.81-5.31 11.81-11.82 0-3.16-1.23-6.13-3.35-8.4Zm-8.46 18.18h-.01a9.8 9.8 0 0 1-5.02-1.37l-.36-.21-3.81 1 1.02-3.72-.23-.38a9.8 9.8 0 0 1-1.5-5.16c0-5.41 4.41-9.82 9.84-9.82a9.77 9.77 0 0 1 6.95 2.88 9.77 9.77 0 0 1 2.87 6.95c0 5.42-4.42 9.83-9.75 9.83Zm5.39-7.36c-.29-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.29-.77.96-.94 1.15-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.29-.02-.45.13-.6.13-.13.29-.35.44-.52.15-.18.2-.3.29-.49.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.29-1.04 1.02-1.04 2.48 0 1.47 1.06 2.88 1.21 3.08.15.2 2.09 3.19 5.06 4.47.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.08 1.75-.71 2-1.4.25-.69.25-1.28.17-1.4-.07-.12-.27-.2-.56-.34Z"/>
-      </svg>
-    </a>
-  </aside>
+<body id="top" class="min-h-screen bg-[#F5F7FB] text-slate-900 dark:bg-midnight dark:text-slate-100 bg-grid-pattern selection:bg-indigo-500/30 pb-24 md:pb-0">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <!-- Top Scroll Progress Bar -->
+  <div id="scroll-progress" aria-hidden="true"></div>
 
-  <!-- Navigation -->
-  <header class="reference-header sticky top-0 z-40 border-b border-slate-800/40 dark:border-slate-800/80 bg-white/75 dark:bg-[#080f1f]/95 backdrop-blur-xl">
-    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6 h-16">
-      <a href="index.html" class="group inline-flex items-center gap-2.5">
-        <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-sm font-bold text-white shadow-md shadow-indigo-500/20 transition-transform group-hover:scale-105">
+  <!-- Animated Aurora Background -->
+  <div class="aurora-stage" aria-hidden="true">
+    <div class="aurora-blob aurora-blob-1"></div>
+    <div class="aurora-blob aurora-blob-2"></div>
+    <div class="aurora-blob aurora-blob-3"></div>
+  </div>
+
+  <!-- Top Navigation (Desktop Bar + Mobile App Header) -->
+  <header class="sticky top-0 z-40 border-b border-slate-200/70 dark:border-slate-800/70 bg-white/80 dark:bg-midnight/80 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 sm:px-6 h-14 md:h-16">
+      <a href="index.html" class="group inline-flex items-center gap-2.5 active:scale-95 transition-transform">
+        <span data-profile="initials" class="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-600 via-violet-600 to-emerald-500 text-sm font-bold text-white shadow-lg shadow-indigo-500/25 transition-transform group-hover:scale-105">
           ZA
         </span>
-        <span class="font-semibold tracking-tight text-slate-900 dark:text-white">Zohaib Aslam</span>
+        <div class="leading-tight">
+          <span data-profile="name" class="block text-sm sm:text-base font-bold tracking-tight text-slate-900 dark:text-white">Zohaib Aslam</span>
+          <span class="md:hidden block text-[10px] font-medium text-emerald-600 dark:text-emerald-400">● Online • Home</span>
+        </div>
       </a>
 
-      <nav class="hidden md:flex items-center gap-1 rounded-full border border-slate-200/80 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-900/60 p-1" aria-label="Primary Navigation">
-        <a href="index.html" class="rounded-full bg-white dark:bg-slate-800 px-4 py-1.5 text-sm font-semibold text-slate-900 dark:text-white shadow-sm">Home</a>
+      <nav class="hidden md:flex items-center gap-1 rounded-full border border-slate-200/80 dark:border-slate-800 bg-slate-100/80 dark:bg-slate-900/70 p-1" aria-label="Primary Navigation">
+        <a href="index.html" class="rounded-full bg-white dark:bg-indigo-600 px-4 py-1.5 text-sm font-semibold text-slate-900 dark:text-white shadow-sm">Home</a>
         <a href="projects.html" class="rounded-full px-4 py-1.5 text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition">Projects</a>
         <a href="about.html" class="rounded-full px-4 py-1.5 text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition">About</a>
         <a href="contact.html" class="rounded-full px-4 py-1.5 text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition">Contact</a>
       </nav>
 
-      <div class="flex items-center gap-2.5">
-        <button data-theme-toggle type="button" class="inline-flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 text-slate-700 dark:text-slate-300 hover:border-indigo-500/40 transition cursor-pointer">
+      <div class="flex items-center gap-2">
+        <button data-theme-toggle type="button" class="inline-flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-slate-900/80 text-slate-700 dark:text-slate-300 hover:border-indigo-500/50 transition active:scale-95 cursor-pointer">
           <svg data-icon="sun" class="hidden h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2m0 14v2m9-9h-2M5 12H3m15.364 6.364l-1.414-1.414M7.05 7.05L5.636 5.636m12.728 0l-1.414 1.414M7.05 16.95l-1.414 1.414M12 8a4 4 0 100 8 4 4 0 000-8z" />
           </svg>
@@ -82,72 +67,247 @@
           </svg>
         </button>
 
-        <a href="contact.html" class="hidden sm:inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 px-4 py-2 text-sm font-semibold text-white shadow-sm shadow-indigo-500/25 transition">
-          Hire Me
+        <a href="https://wa.me/923103932884" data-profile-whatsapp target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="md:hidden inline-flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-500 active:scale-95 transition">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.56 0 .25 5.31.25 11.82c0 2.08.54 4.12 1.57 5.91L.14 24l6.43-1.69a11.82 11.82 0 0 0 5.48 1.39h.01c6.5 0 11.81-5.31 11.81-11.82 0-3.16-1.23-6.13-3.35-8.4Z"/></svg>
         </a>
 
-        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-label="Toggle Menu" class="md:hidden inline-flex h-9 w-9 items-center justify-center rounded-xl border border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 text-slate-700 dark:text-slate-300">
-          <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
-          </svg>
-        </button>
+        <a href="contact.html" class="hidden md:inline-flex btn-shine items-center gap-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 px-4 py-2 text-sm font-semibold text-white shadow-md shadow-indigo-500/25 transition active:scale-95">
+          Hire Me
+        </a>
       </div>
-    </div>
-
-    <!-- Mobile Drawer -->
-    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-obsidian/95 px-4 py-3 space-y-1">
-      <a href="index.html" class="block rounded-xl bg-indigo-500/10 px-3 py-2 text-sm font-semibold text-indigo-600 dark:text-indigo-400">Home</a>
-      <a href="projects.html" class="block rounded-xl px-3 py-2 text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-900">Projects</a>
-      <a href="about.html" class="block rounded-xl px-3 py-2 text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-900">About</a>
-      <a href="contact.html" class="block rounded-xl px-3 py-2 text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-900">Contact</a>
     </div>
   </header>
 
-  <main>
+  <main id="main-content" tabindex="-1" class="page-enter">
     <!-- Hero Section -->
-    <section class="hero-section relative overflow-hidden">
-      <div class="hero-grid mx-auto max-w-7xl px-4 sm:px-6">
-        <div class="hero-copy">
-          <div class="hero-kicker">
-            <span class="kicker-dot"></span>
-            Hi, I am Zohaib Aslam. I do Web &amp; Android
+    <section class="mx-auto max-w-6xl px-4 sm:px-6 pt-8 pb-12 sm:pt-16 sm:pb-20">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1.5 text-xs font-semibold text-emerald-700 dark:text-emerald-300">
+            <span class="relative flex h-2 w-2">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+            </span>
+            <span data-profile="kicker">Hi, I'm Zohaib Aslam — Web &amp; App Developer</span>
           </div>
 
-          <h1>
-            Designing &amp; Building Digital
-            <span>Experiences Users Love.</span>
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-slate-900 dark:text-white leading-[1.08]">
+            <span class="block">Hi, I am Zohaib Aslam</span>
+            <span class="block gradient-text-animated mt-1">
+              I am a <span id="typed-role" aria-hidden="true">Web Developer</span><span class="ml-1 inline-block h-[0.85em] border-l-2 border-current align-middle animate-pulse" aria-hidden="true"></span>
+              <span class="sr-only">Web Developer, App Developer, and Graphic Designer.</span>
+            </span>
           </h1>
 
-          <p class="hero-description">
-            I design visually appealing interfaces and build reliable, scalable, and seamless applications for modern businesses.
+          <p data-profile="tagline" class="mx-auto lg:mx-0 max-w-xl text-base sm:text-lg leading-relaxed text-slate-600 dark:text-slate-300">
+            I design clean, modern websites and build fast Android apps that help businesses grow.
           </p>
 
-          <div class="hero-actions">
-            <a href="contact.html" class="hire-button">Hire Me</a>
-            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="linkedin-button">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 8.5V18M6.5 5.5v.01M10.5 18v-5.3c0-2.2 1.4-3.7 3.4-3.7 1.8 0 3.6 1.1 3.6 3.8V18M10.5 9.5V18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-              LinkedIn/Book
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3 pt-2">
+            <a href="contact.html" class="btn-shine inline-flex items-center justify-center gap-2 rounded-2xl bg-indigo-600 hover:bg-indigo-500 px-6 py-3.5 text-sm font-bold text-white shadow-lg shadow-indigo-500/25 transition active:scale-95">
+              Hire Me Now
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
+            <a href="projects.html" class="inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-300 dark:border-slate-700 bg-white/75 dark:bg-slate-900/70 px-6 py-3.5 text-sm font-bold text-slate-800 dark:text-slate-100 hover:border-indigo-500/50 transition active:scale-95">
+              See My Work
             </a>
           </div>
         </div>
 
-        <div class="hero-portrait" aria-label="Zohaib Aslam portrait">
-          <div class="portrait-halo"></div>
-          <img class="portrait-svg" src="assets/serious-young-man.png" alt="Zohaib Aslam" />
+        <!-- Clean Cutout Portrait (Zero boxy background) -->
+        <div class="lg:col-span-5">
+          <div class="portrait-stage mx-auto max-w-sm min-h-[340px] sm:min-h-[420px]">
+            <div class="portrait-aura" aria-hidden="true"></div>
+            <img
+              data-profile-src="photo"
+              src="assets/serious-young-man-hero.webp"
+              alt="Zohaib Aslam"
+              width="432"
+              height="576"
+              fetchpriority="high"
+              decoding="async"
+              class="portrait-cutout max-h-[360px] sm:max-h-[430px] w-auto object-contain"
+            />
+
+            <!-- Floating Animated Skill Chips -->
+            <div class="floating-chip absolute left-2 sm:left-0 top-12 rounded-2xl border border-slate-200/80 dark:border-slate-700/80 bg-white/85 dark:bg-slate-900/85 backdrop-blur-md px-3.5 py-2 shadow-xl">
+              <p class="text-[11px] font-bold text-slate-900 dark:text-white">⚡ Web Apps</p>
+              <p class="text-[10px] text-slate-500 dark:text-slate-400">Fast &amp; Modern</p>
+            </div>
+
+            <div class="floating-chip-delay absolute right-2 sm:right-0 bottom-14 rounded-2xl border border-slate-200/80 dark:border-slate-700/80 bg-white/85 dark:bg-slate-900/85 backdrop-blur-md px-3.5 py-2 shadow-xl">
+              <p class="text-[11px] font-bold text-slate-900 dark:text-white">📱 Android Apps</p>
+              <p class="text-[10px] text-emerald-600 dark:text-emerald-400">Clean &amp; Smooth</p>
+            </div>
+          </div>
         </div>
       </div>
 
+      <!-- Animated Quick Stats -->
+      <div id="hero-stats" class="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
+        <div class="h-24 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-200/50 dark:bg-slate-900/50 animate-pulse"></div>
+        <div class="h-24 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-200/50 dark:bg-slate-900/50 animate-pulse"></div>
+        <div class="h-24 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-200/50 dark:bg-slate-900/50 animate-pulse"></div>
+        <div class="h-24 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-200/50 dark:bg-slate-900/50 animate-pulse"></div>
+      </div>
     </section>
 
-    <!-- Featured Work (Loaded via AJAX from data/projects.json) -->
-    <section class="mx-auto max-w-6xl px-4 sm:px-6 py-16 border-t border-slate-200/70 dark:border-slate-800/80">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
-        <div>
-          <span class="text-xs font-mono-code uppercase tracking-widest text-indigo-600 dark:text-indigo-400">Selected Case Studies</span>
-          <h2 class="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white">Featured Projects</h2>
+    <!-- What I Do -->
+    <section class="mx-auto max-w-6xl px-4 sm:px-6 py-12 sm:py-16 border-t border-slate-200/70 dark:border-slate-800/70">
+      <div class="reveal mb-8 sm:mb-10 max-w-2xl">
+        <span class="text-xs font-mono-code font-semibold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">What I Do</span>
+        <h2 class="font-display mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white">How I can help you</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-5">
+        <div class="glow-card reveal rounded-3xl border border-slate-200/80 dark:border-slate-800 bg-white/85 dark:bg-slate-900/65 backdrop-blur-md p-6 sm:p-7">
+          <div class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-indigo-500/15 text-indigo-600 dark:text-indigo-400">
+            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white">Website Development</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+            Clean, fast websites that look great on phones, tablets, and computers.
+          </p>
         </div>
-        <a href="projects.html" class="inline-flex items-center gap-1.5 text-sm font-semibold text-indigo-600 dark:text-indigo-400 hover:text-indigo-500 transition">
-          View all projects
+
+        <div class="glow-card reveal rounded-3xl border border-slate-200/80 dark:border-slate-800 bg-white/85 dark:bg-slate-900/65 backdrop-blur-md p-6 sm:p-7" style="transition-delay: 90ms">
+          <div class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400">
+            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white">Android App Development</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+            Smooth and reliable Android apps built for everyday users and businesses.
+          </p>
+        </div>
+
+        <div class="glow-card reveal rounded-3xl border border-slate-200/80 dark:border-slate-800 bg-white/85 dark:bg-slate-900/65 backdrop-blur-md p-6 sm:p-7" style="transition-delay: 180ms">
+          <div class="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-violet-500/15 text-violet-600 dark:text-violet-400">
+            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white">UI &amp; Graphic Design</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+            Modern app screens, logos, and simple designs that make your brand stand out.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Technologies -->
+    <section id="skills" class="mx-auto max-w-6xl px-4 sm:px-6 py-12 sm:py-16 border-t border-slate-200/70 dark:border-slate-800/70">
+      <div class="reveal mb-8 sm:mb-10 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div class="max-w-2xl">
+          <span class="text-xs font-mono-code font-semibold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">Skills &amp; Technologies</span>
+          <h2 class="font-display mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white">Tools I use to bring ideas to life</h2>
+          <p class="mt-3 text-sm sm:text-base leading-relaxed text-slate-600 dark:text-slate-300">
+            From polished interfaces to reliable backends and easy-to-manage websites.
+          </p>
+        </div>
+        <span class="inline-flex w-fit items-center gap-2 rounded-full border border-indigo-500/20 bg-indigo-500/10 px-3.5 py-2 text-xs font-semibold text-indigo-700 dark:text-indigo-300">
+          <span class="h-1.5 w-1.5 rounded-full bg-emerald-500"></span>
+          8 skills in my toolkit
+        </span>
+      </div>
+
+      <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4">
+        <article class="glow-card reveal group rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white/85 dark:bg-slate-900/65 p-4 sm:p-5 transition-shadow hover:shadow-xl hover:shadow-orange-500/5">
+          <div class="flex items-center justify-between gap-2">
+            <span aria-hidden="true" class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-orange-500/10 text-lg font-black text-orange-600 dark:text-orange-400">&lt;/&gt;</span>
+            <span class="text-[10px] font-mono-code uppercase tracking-wider text-slate-400 dark:text-slate-500">01</span>
+          </div>
+          <h3 class="mt-4 text-base font-bold text-slate-900 dark:text-white">HTML</h3>
+          <p class="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-400">Semantic structure for accessible web pages.</p>
+          <span class="mt-4 inline-flex rounded-full border border-orange-500/20 bg-orange-500/5 px-2.5 py-1 text-[10px] font-semibold text-orange-700 dark:text-orange-300">Frontend</span>
+        </article>
+
+        <article class="glow-card reveal group rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white/85 dark:bg-slate-900/65 p-4 sm:p-5 transition-shadow hover:shadow-xl hover:shadow-blue-500/5" style="transition-delay: 50ms">
+          <div class="flex items-center justify-between gap-2">
+            <span aria-hidden="true" class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-blue-500/10 text-lg font-black text-blue-600 dark:text-blue-400">#</span>
+            <span class="text-[10px] font-mono-code uppercase tracking-wider text-slate-400 dark:text-slate-500">02</span>
+          </div>
+          <h3 class="mt-4 text-base font-bold text-slate-900 dark:text-white">CSS</h3>
+          <p class="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-400">Responsive styling, layouts, and visual details.</p>
+          <span class="mt-4 inline-flex rounded-full border border-blue-500/20 bg-blue-500/5 px-2.5 py-1 text-[10px] font-semibold text-blue-700 dark:text-blue-300">Frontend</span>
+        </article>
+
+        <article class="glow-card reveal group rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white/85 dark:bg-slate-900/65 p-4 sm:p-5 transition-shadow hover:shadow-xl hover:shadow-yellow-500/5" style="transition-delay: 100ms">
+          <div class="flex items-center justify-between gap-2">
+            <span aria-hidden="true" class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-yellow-500/10 px-1 text-sm font-black text-yellow-700 dark:text-yellow-300">JS</span>
+            <span class="text-[10px] font-mono-code uppercase tracking-wider text-slate-400 dark:text-slate-500">03</span>
+          </div>
+          <h3 class="mt-4 text-base font-bold text-slate-900 dark:text-white">JavaScript</h3>
+          <p class="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-400">Interactive features and dynamic experiences.</p>
+          <span class="mt-4 inline-flex rounded-full border border-yellow-500/20 bg-yellow-500/5 px-2.5 py-1 text-[10px] font-semibold text-yellow-700 dark:text-yellow-300">Frontend</span>
+        </article>
+
+        <article class="glow-card reveal group rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white/85 dark:bg-slate-900/65 p-4 sm:p-5 transition-shadow hover:shadow-xl hover:shadow-cyan-500/5" style="transition-delay: 150ms">
+          <div class="flex items-center justify-between gap-2">
+            <span aria-hidden="true" class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-cyan-500/10 px-1 text-[11px] font-black text-cyan-700 dark:text-cyan-300">TW</span>
+            <span class="text-[10px] font-mono-code uppercase tracking-wider text-slate-400 dark:text-slate-500">04</span>
+          </div>
+          <h3 class="mt-4 text-base font-bold text-slate-900 dark:text-white">Tailwind CSS</h3>
+          <p class="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-400">Utility-first styling for consistent interfaces.</p>
+          <span class="mt-4 inline-flex rounded-full border border-cyan-500/20 bg-cyan-500/5 px-2.5 py-1 text-[10px] font-semibold text-cyan-700 dark:text-cyan-300">Frontend</span>
+        </article>
+
+        <article class="glow-card reveal group rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white/85 dark:bg-slate-900/65 p-4 sm:p-5 transition-shadow hover:shadow-xl hover:shadow-purple-500/5" style="transition-delay: 200ms">
+          <div class="flex items-center justify-between gap-2">
+            <span aria-hidden="true" class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-purple-500/10 px-1 text-sm font-black text-purple-700 dark:text-purple-300">B</span>
+            <span class="text-[10px] font-mono-code uppercase tracking-wider text-slate-400 dark:text-slate-500">05</span>
+          </div>
+          <h3 class="mt-4 text-base font-bold text-slate-900 dark:text-white">Bootstrap</h3>
+          <p class="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-400">Responsive layouts and ready-to-use UI components.</p>
+          <span class="mt-4 inline-flex rounded-full border border-purple-500/20 bg-purple-500/5 px-2.5 py-1 text-[10px] font-semibold text-purple-700 dark:text-purple-300">Frontend</span>
+        </article>
+
+        <article class="glow-card reveal group rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white/85 dark:bg-slate-900/65 p-4 sm:p-5 transition-shadow hover:shadow-xl hover:shadow-violet-500/5" style="transition-delay: 250ms">
+          <div class="flex items-center justify-between gap-2">
+            <span aria-hidden="true" class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-violet-500/10 px-1 text-[11px] font-black text-violet-700 dark:text-violet-300">php</span>
+            <span class="text-[10px] font-mono-code uppercase tracking-wider text-slate-400 dark:text-slate-500">06</span>
+          </div>
+          <h3 class="mt-4 text-base font-bold text-slate-900 dark:text-white">PHP</h3>
+          <p class="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-400">Server-side logic for dynamic websites.</p>
+          <span class="mt-4 inline-flex rounded-full border border-violet-500/20 bg-violet-500/5 px-2.5 py-1 text-[10px] font-semibold text-violet-700 dark:text-violet-300">Backend</span>
+        </article>
+
+        <article class="glow-card reveal group rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white/85 dark:bg-slate-900/65 p-4 sm:p-5 transition-shadow hover:shadow-xl hover:shadow-sky-500/5" style="transition-delay: 300ms">
+          <div class="flex items-center justify-between gap-2">
+            <span aria-hidden="true" class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-sky-500/10 px-1 text-[10px] font-black text-sky-700 dark:text-sky-300">SQL</span>
+            <span class="text-[10px] font-mono-code uppercase tracking-wider text-slate-400 dark:text-slate-500">07</span>
+          </div>
+          <h3 class="mt-4 text-base font-bold text-slate-900 dark:text-white">MySQL</h3>
+          <p class="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-400">Structured data storage and database queries.</p>
+          <span class="mt-4 inline-flex rounded-full border border-sky-500/20 bg-sky-500/5 px-2.5 py-1 text-[10px] font-semibold text-sky-700 dark:text-sky-300">Database</span>
+        </article>
+
+        <article class="glow-card reveal group rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white/85 dark:bg-slate-900/65 p-4 sm:p-5 transition-shadow hover:shadow-xl hover:shadow-fuchsia-500/5" style="transition-delay: 350ms">
+          <div class="flex items-center justify-between gap-2">
+            <span aria-hidden="true" class="inline-flex h-11 w-11 items-center justify-center rounded-xl bg-fuchsia-500/10 text-lg font-black text-fuchsia-700 dark:text-fuchsia-300">W</span>
+            <span class="text-[10px] font-mono-code uppercase tracking-wider text-slate-400 dark:text-slate-500">08</span>
+          </div>
+          <h3 class="mt-4 text-base font-bold text-slate-900 dark:text-white">WordPress</h3>
+          <p class="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-400">Flexible content-managed websites.</p>
+          <span class="mt-4 inline-flex rounded-full border border-fuchsia-500/20 bg-fuchsia-500/5 px-2.5 py-1 text-[10px] font-semibold text-fuchsia-700 dark:text-fuchsia-300">CMS</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Featured Work (Loaded via AJAX) -->
+    <section class="mx-auto max-w-6xl px-4 sm:px-6 py-12 sm:py-16 border-t border-slate-200/70 dark:border-slate-800/70">
+      <div class="reveal flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 sm:mb-10">
+        <div>
+          <span class="text-xs font-mono-code font-semibold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">Featured Work</span>
+          <h2 class="font-display mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white">My Latest Projects</h2>
+        </div>
+        <a href="projects.html" class="inline-flex items-center gap-1.5 text-sm font-bold text-indigo-600 dark:text-indigo-400 hover:text-indigo-500 transition">
+          See all projects
           <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
             <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
           </svg>
@@ -155,70 +315,50 @@
       </div>
 
       <div id="featured-projects-grid" class="grid md:grid-cols-3 gap-6">
-        <div class="h-80 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-900/50 animate-pulse"></div>
-        <div class="h-80 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-900/50 animate-pulse"></div>
-        <div class="h-80 rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-100/70 dark:bg-slate-900/50 animate-pulse"></div>
+        <div class="h-80 rounded-3xl border border-slate-200 dark:border-slate-800 bg-slate-200/50 dark:bg-slate-900/50 animate-pulse"></div>
+        <div class="h-80 rounded-3xl border border-slate-200 dark:border-slate-800 bg-slate-200/50 dark:bg-slate-900/50 animate-pulse"></div>
+        <div class="h-80 rounded-3xl border border-slate-200 dark:border-slate-800 bg-slate-200/50 dark:bg-slate-900/50 animate-pulse"></div>
       </div>
     </section>
 
-    <!-- Capabilities -->
-    <section class="mx-auto max-w-6xl px-4 sm:px-6 py-16 border-t border-slate-200/70 dark:border-slate-800/80">
-      <div class="mb-10 max-w-2xl">
-        <span class="text-xs font-mono-code uppercase tracking-widest text-indigo-600 dark:text-indigo-400">Capabilities</span>
-        <h2 class="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white">How I help teams ship</h2>
+    <!-- How I Work -->
+    <section class="mx-auto max-w-6xl px-4 sm:px-6 py-12 sm:py-16 border-t border-slate-200/70 dark:border-slate-800/70">
+      <div class="reveal mb-8 sm:mb-10 max-w-2xl">
+        <span class="text-xs font-mono-code font-semibold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">Simple Process</span>
+        <h2 class="font-display mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white">How we work together</h2>
       </div>
 
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="reveal rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white/75 dark:bg-slate-900/60 p-7">
-          <div class="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400">
-            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-            </svg>
-          </div>
-          <h3 class="text-lg font-semibold text-slate-900 dark:text-white">Frontend Architecture</h3>
-          <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-            Clean semantic HTML, responsive Tailwind interfaces, asynchronous AJAX data flows, and sub-second Core Web Vitals.
-          </p>
+      <div class="grid md:grid-cols-3 gap-5">
+        <div class="glow-card reveal rounded-3xl border border-slate-200/80 dark:border-slate-800 bg-white/85 dark:bg-slate-900/65 p-6">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-indigo-600 text-xs font-bold text-white">01</span>
+          <h3 class="mt-4 text-lg font-bold text-slate-900 dark:text-white">Plan Your Idea</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">We talk about what you need, your goals, and design a simple layout.</p>
         </div>
-
-        <div class="reveal rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white/75 dark:bg-slate-900/60 p-7" style="transition-delay: 80ms">
-          <div class="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">
-            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z" />
-            </svg>
-          </div>
-          <h3 class="text-lg font-semibold text-slate-900 dark:text-white">Design Systems</h3>
-          <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-            Accessible WAI-ARIA primitives, dark/light token palettes, and reusable UI libraries that keep product squads aligned.
-          </p>
+        <div class="glow-card reveal rounded-3xl border border-slate-200/80 dark:border-slate-800 bg-white/85 dark:bg-slate-900/65 p-6" style="transition-delay: 90ms">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-violet-600 text-xs font-bold text-white">02</span>
+          <h3 class="mt-4 text-lg font-bold text-slate-900 dark:text-white">Build &amp; Animate</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">I write clean code and add smooth animations so everything feels great.</p>
         </div>
-
-        <div class="reveal rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white/75 dark:bg-slate-900/60 p-7" style="transition-delay: 160ms">
-          <div class="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-xl bg-violet-500/10 text-violet-600 dark:text-violet-400">
-            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-            </svg>
-          </div>
-          <h3 class="text-lg font-semibold text-slate-900 dark:text-white">Interactive Prototyping</h3>
-          <p class="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-            Rapidly turning ideas into interactive browser prototypes with tactile motion, crisp SVG graphics, and real API integrations.
-          </p>
+        <div class="glow-card reveal rounded-3xl border border-slate-200/80 dark:border-slate-800 bg-white/85 dark:bg-slate-900/65 p-6" style="transition-delay: 180ms">
+          <span class="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-emerald-600 text-xs font-bold text-white">03</span>
+          <h3 class="mt-4 text-lg font-bold text-slate-900 dark:text-white">Test &amp; Launch</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">We test on mobile and desktop, then launch your website or app live.</p>
         </div>
       </div>
     </section>
 
     <!-- Call to Action -->
-    <section class="mx-auto max-w-6xl px-4 sm:px-6 pb-24 pt-8">
-      <div class="reveal relative overflow-hidden rounded-3xl border border-indigo-500/30 bg-gradient-to-br from-indigo-600 to-violet-700 p-8 sm:p-12 text-white shadow-2xl">
+    <section class="mx-auto max-w-6xl px-4 sm:px-6 pb-16 pt-4">
+      <div class="reveal relative overflow-hidden rounded-3xl border border-indigo-500/30 bg-gradient-to-br from-indigo-600 via-violet-600 to-indigo-700 p-7 sm:p-12 text-white shadow-2xl">
         <div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div class="max-w-xl">
-            <h2 class="text-2xl sm:text-4xl font-bold tracking-tight">Have an ambitious product in mind?</h2>
-            <p class="mt-3 text-sm sm:text-base text-indigo-100">
-              Let's build something fast, thoughtful, and unforgettable. Send a brief via the AJAX contact form and I'll reply within 24 hours.
+            <h2 class="font-display text-2xl sm:text-4xl font-bold tracking-tight">Have a project in mind?</h2>
+            <p class="mt-2.5 text-sm sm:text-base text-indigo-100">
+              Send me a quick message on WhatsApp or Email. I usually reply within a few hours.
             </p>
           </div>
-          <a href="contact.html" class="inline-flex shrink-0 items-center justify-center gap-2 rounded-xl bg-white px-6 py-3.5 text-sm font-semibold text-indigo-700 shadow-lg hover:bg-indigo-50 transition">
-            Start a Conversation
+          <a href="contact.html" class="btn-shine inline-flex shrink-0 items-center justify-center gap-2 rounded-2xl bg-white px-6 py-3.5 text-sm font-bold text-indigo-700 shadow-lg hover:bg-indigo-50 transition active:scale-95">
+            Contact Me
             <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
@@ -228,40 +368,108 @@
     </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="site-footer">
-    <div class="mx-auto max-w-7xl px-4 sm:px-6 py-10">
-      <div class="footer-grid">
-        <div>
-          <a href="index.html" class="footer-brand">ZOHAIB ASLAM</a>
-          <p>Designer &amp; developer creating useful digital experiences.</p>
-        </div>
-        <div>
-          <h3>Explore</h3>
-          <div class="footer-links">
-            <a href="index.html">Home</a>
-            <a href="projects.html">Projects</a>
-            <a href="about.html">About</a>
-            <a href="contact.html">Contact</a>
+  <!-- Unified Footer (Same across all pages) -->
+  <footer class="border-t border-indigo-400/20 bg-gradient-to-br from-slate-950 via-indigo-950 to-slate-950 text-slate-100">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 py-12">
+      <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="lg:col-span-2 space-y-3">
+          <a href="index.html" class="inline-flex items-center gap-2.5">
+            <span data-profile="initials" class="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-600 to-emerald-500 text-sm font-bold text-white">ZA</span>
+            <span data-profile="name" class="text-lg font-bold text-white">Zohaib Aslam</span>
+          </a>
+          <p data-profile="tagline" class="max-w-sm text-base text-slate-300 leading-relaxed">
+            I design clean, modern websites and build fast Android apps that help businesses grow.
+          </p>
+          <div class="flex flex-wrap gap-2 pt-1">
+            <a href="https://github.com/jarwar1326-cmy" data-profile-href="socials.github" target="_blank" rel="noopener noreferrer" class="rounded-xl border border-white/10 px-3 py-2 text-sm font-semibold text-slate-300 hover:border-indigo-400/50 hover:text-indigo-300 transition">GitHub ↗</a>
+            <a href="https://www.linkedin.com" data-profile-href="socials.linkedin" target="_blank" rel="noopener noreferrer" class="rounded-xl border border-white/10 px-3 py-2 text-sm font-semibold text-slate-300 hover:border-indigo-400/50 hover:text-indigo-300 transition">LinkedIn ↗</a>
+            <a href="https://wa.me/923103932884" data-profile-whatsapp target="_blank" rel="noopener noreferrer" class="rounded-xl border border-white/10 px-3 py-2 text-sm font-semibold text-emerald-300 hover:border-emerald-400/50 transition">WhatsApp ↗</a>
           </div>
         </div>
+
         <div>
-          <h3>Connect</h3>
-          <div class="footer-links">
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-            <a href="mailto:hello@aamir.dev">Email</a>
-          </div>
+          <h3 class="text-sm font-mono-code font-bold uppercase tracking-wider text-white mb-3">Pages</h3>
+          <ul class="space-y-2.5 text-base text-slate-300">
+            <li><a href="index.html" class="hover:text-indigo-300 transition">Home</a></li>
+            <li><a href="projects.html" class="hover:text-indigo-300 transition">Projects</a></li>
+            <li><a href="about.html" class="hover:text-indigo-300 transition">About Me</a></li>
+            <li><a href="contact.html" class="hover:text-indigo-300 transition">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-sm font-mono-code font-bold uppercase tracking-wider text-white mb-3">Quick Contact</h3>
+          <ul class="space-y-2.5 text-base text-slate-300">
+            <li><a href="mailto:zohaibaslam5379@gmail.com" data-profile-email class="hover:text-indigo-300 transition break-all">zohaibaslam5379@gmail.com</a></li>
+            <li><a href="tel:+923103932884" class="hover:text-emerald-300 transition">+92 310 3932884</a></li>
+            <li data-profile="location">Tando Allahyar, Sindh, Pakistan</li>
+            <li><a href="#top" class="inline-flex items-center gap-1 text-indigo-300 font-semibold hover:underline">Back to top ↑</a></li>
+          </ul>
         </div>
       </div>
-      <div class="footer-bottom">
-        <p>© <span id="footer-year">2026</span> Zohaib Aslam. All rights reserved.</p>
-        <a href="#top">Back to top ↑</a>
+
+      <div class="mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm text-slate-400">
+        <p>© <span id="footer-year">2026</span> <span data-profile="name">Zohaib Aslam</span>. All rights reserved.</p>
+
       </div>
     </div>
   </footer>
 
+  <!-- Mobile App Floating Bottom Tab Bar -->
+  <nav class="md:hidden fixed bottom-3 left-3 right-3 z-50 mobile-app-dock rounded-2xl border border-slate-200/80 dark:border-slate-700/80 bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl px-2 py-1.5 grid grid-cols-4 gap-1" aria-label="Mobile App Navigation">
+    <a href="index.html" class="flex flex-col items-center justify-center gap-0.5 rounded-xl bg-indigo-600 text-white py-2 text-[11px] font-bold shadow-md shadow-indigo-500/30 active:scale-95 transition">
+      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+      <span>Home</span>
+    </a>
+    <a href="projects.html" class="flex flex-col items-center justify-center gap-0.5 rounded-xl text-slate-600 dark:text-slate-300 py-2 text-[11px] font-semibold active:scale-95 transition">
+      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>
+      <span>Projects</span>
+    </a>
+    <a href="about.html" class="flex flex-col items-center justify-center gap-0.5 rounded-xl text-slate-600 dark:text-slate-300 py-2 text-[11px] font-semibold active:scale-95 transition">
+      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+      <span>About</span>
+    </a>
+    <a href="contact.html" class="flex flex-col items-center justify-center gap-0.5 rounded-xl text-slate-600 dark:text-slate-300 py-2 text-[11px] font-semibold active:scale-95 transition">
+      <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+      <span>Contact</span>
+    </a>
+  </nav>
+
   <script src="js/ajax.js"></script>
   <script src="js/app.js"></script>
+  <script>
+    (function () {
+      const roleElement = document.getElementById('typed-role');
+      if (!roleElement) return;
+
+      const roles = ['Web Developer', 'App Developer', 'Graphic Designer'];
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduceMotion) return;
+
+      let roleIndex = 0;
+      let characterIndex = roles[0].length;
+      let deleting = true;
+
+      function animateRole() {
+        const role = roles[roleIndex];
+        characterIndex += deleting ? -1 : 1;
+        roleElement.textContent = role.slice(0, characterIndex);
+
+        let delay = deleting ? 60 : 100;
+        if (!deleting && characterIndex === role.length) {
+          deleting = true;
+          delay = 1200;
+        } else if (deleting && characterIndex === 0) {
+          deleting = false;
+          roleIndex = (roleIndex + 1) % roles.length;
+          delay = 350;
+        }
+
+        window.setTimeout(animateRole, delay);
+      }
+
+      window.setTimeout(animateRole, 1200);
+    })();
+  </script>
 </body>
 </html>
